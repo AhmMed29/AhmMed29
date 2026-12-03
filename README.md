@@ -5,9 +5,6 @@
   <p><strong>Backend Developer · .NET</strong></p>
   <p>Building practical apps and APIs with clean, reliable code.</p>
 
-  <a href="https://github.com/AhmMed29?tab=followers">
-    <img src="https://img.shields.io/github/followers/AhmMed29?style=flat&color=111827&label=Followers" alt="GitHub followers" />
-  </a>
   <a href="https://github.com/AhmMed29?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-.NET-512BD4?style=flat&logo=dotnet&logoColor=white" alt=".NET developer" />
   </a>
@@ -17,9 +14,9 @@
 
 ## About
 
-- 💻 Backend developer focused on the .NET ecosystem
-- 🧩 Interested in APIs, software architecture, and useful products
-- 🚀 Currently building and improving open-source projects
+- Backend developer focused on the .NET ecosystem
+- Interested in APIs, software architecture, and useful products
+- Currently building and improving open-source projects
 
 ## Tech stack
 
@@ -37,19 +34,31 @@
 
 ## Featured projects
 
-| Project | Description | Stars |
-| --- | --- | --- |
-| [**Jamrah**](https://github.com/AhmMed29/jamrah) | A local-first productivity app for tasks, goals, and focus. Built with .NET MAUI. | [![Stars](https://img.shields.io/github/stars/AhmMed29/jamrah?style=flat&color=7c3aed)](https://github.com/AhmMed29/jamrah/stargazers) |
-| [**EduVibe**](https://github.com/AhmMed29/EduVibe) | A .NET course platform API built with a layered architecture and SQL Server. | [![Stars](https://img.shields.io/github/stars/AhmMed29/EduVibe?style=flat&color=2563eb)](https://github.com/AhmMed29/EduVibe/stargazers) |
-| [**Student Management System**](https://github.com/AhmMed29/Student-Management-System-MVC) | A student management app built with ASP.NET MVC. | [![Stars](https://img.shields.io/github/stars/AhmMed29/Student-Management-System-MVC?style=flat&color=111827)](https://github.com/AhmMed29/Student-Management-System-MVC/stargazers) |
+| Project | Description |
+| --- | --- |
+| [**Jamrah**](https://github.com/AhmMed29/jamrah) | A local-first productivity app for tasks, goals, and focus. Built with .NET MAUI. |
+| [**EduVibe**](https://github.com/AhmMed29/EduVibe) | A .NET course platform API built with a layered architecture and SQL Server. |
+| [**Student Management System**](https://github.com/AhmMed29/Student-Management-System-MVC) | A student management app built with ASP.NET MVC. |
 
-## GitHub stats
+## GitHub metrics
+
+<p>
+  <a href="https://github.com/AhmMed29?tab=followers">
+    <img src="https://img.shields.io/github/followers/AhmMed29?style=flat&color=111827&label=Followers" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/AhmMed29/jamrah/stargazers">
+    <img src="https://img.shields.io/github/stars/AhmMed29/jamrah?style=flat&color=7c3aed&label=Jamrah%20stars" alt="Jamrah stars" />
+  </a>
+  <a href="https://github.com/AhmMed29/EduVibe/stargazers">
+    <img src="https://img.shields.io/github/stars/AhmMed29/EduVibe?style=flat&color=2563eb&label=EduVibe%20stars" alt="EduVibe stars" />
+  </a>
+  <a href="https://github.com/AhmMed29/Student-Management-System-MVC/stargazers">
+    <img src="https://img.shields.io/github/stars/AhmMed29/Student-Management-System-MVC?style=flat&color=111827&label=Student%20Management%20stars" alt="Student Management System stars" />
+  </a>
+</p>
+
+<p><sub>Contribution activity is available in GitHub's native profile graph.</sub></p>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AhmMed29&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=f3f4f6&icon_color=7c3aed&rank_icon=github" alt="Ahmed's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmMed29&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=f3f4f6&langs_count=6" alt="Most used languages" />
-</div>
-
-<div align="center">
-  <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+  <sub>Thanks for stopping by. Feel free to explore my repositories.</sub>
 </div>
